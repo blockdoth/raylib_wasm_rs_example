@@ -1,2 +1,6 @@
 /target
 /Cargo.lock
+.direnv/
+.envrc
+server/static/wasm_raylib_test.wasm
+server/static/wasm_raylib_test.js
